@@ -1,0 +1,150 @@
+<html>
+<head>
+    <title>Задание 3</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 20px;
+        }
+        
+        .menu {
+            width: 200px;
+        }
+        
+        .menu-item {
+            position: relative;
+        }
+        
+        .menu-item > a {
+            display: block;
+            background-color: #DCDCDC;
+            color: black;
+            text-decoration: none;
+            padding: 10px 15px;
+            border-bottom: 1px solid #bbb;
+        }
+        
+        .menu-item > a:hover {
+            background-color: #D3D3D3;
+        }
+        
+        .submenu {
+            display: none;
+            position: static;
+            width: 100%;
+            background-color: #C0C0C0;
+        }
+        
+        .submenu a {
+            display: block;
+            color: black;
+            text-decoration: none;
+            padding: 8px 12px;
+            border-bottom: 1px solid #bbb;
+            padding-left: 25px;
+        }
+        
+        .submenu a:hover {
+            background-color: #A9A9A9;
+        }
+        
+        .menu-item:hover .submenu {
+            display: block;
+        }
+        
+        .submenu-item {
+            position: relative;
+        }
+        
+        .submenu2 {
+            display: none;
+            width: 100%;
+            background-color: #808080;
+        }
+        
+        .submenu2 a {
+            display: block;
+            color: black;
+            text-decoration: none;
+            padding: 8px 12px;
+            border-bottom: 1px solid #aaa;
+            padding-left: 40px;
+        }
+        
+        .submenu2 a:hover {
+            background-color: 	#696969;
+        }
+        
+        .submenu-item:hover .submenu2 {
+            display: block;
+        }
+    </style>
+</head>
+<body>
+    <div class="menu">
+        <div class="menu-item">
+            <a href="#">Главная</a>
+            <div class="submenu">
+                <a href="#">Главная страница</a>
+                <a href="#">Контакты</a>
+                <a href="#">О нас</a>
+            </div>
+        </div>
+        
+        <div class="menu-item">
+            <a href="#">Отделы продаж</a>
+            <div class="submenu">
+                <a href="#">ООО "ООО"</a>
+            </div>
+        </div>
+        
+        <div class="menu-item">
+            <a href="#">Поставщики</a>
+            <div class="submenu">
+                <a href="#">ООО "Дизайн"</a>
+                <a href="#">ООО "Арт"</a>
+                <a href="#">ООО "Фотостиль"</a>
+            </div>
+        </div>
+        
+        <div class="menu-item">
+            <a href="#">Наши услуги</a>
+            <div class="submenu">
+                <a href="#">Очки для слепых</a>
+                <a href="#">Вакцина от рака</a>
+                <a href="#">Дизайн</a>
+            </div>
+        </div>
+        
+        <div class="menu-item">
+            <a href="#">Контакты</a>
+            <div class="submenu">
+                <div class="submenu-item">
+                    <a href="#">Адрес</a>
+                    <div class="submenu2">
+                        <a href="#">Дом Пушкина, Колотушкина</a>
+                    </div>
+                </div>
+                <div class="submenu-item">
+                    <a href="#">Холодная линия: Маями</a>
+                    <div class="submenu2">
+                        <a href="#">8 800 555 35 35</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+        
+        <div class="menu-item">
+            <a href="#">О нас</a>
+            <div class="submenu">
+                <div class="submenu-item">
+                    <a href="#">Все в рамках закона</a>
+                    <div class="submenu2">
+                        <a href="#">И это правда</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</body>
+</html>
